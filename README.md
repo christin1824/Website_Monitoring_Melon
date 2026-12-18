@@ -8,7 +8,7 @@ Pastikan sudah memasang:
 
 - Python
 - Node.js dan npm
-- Akun Supabase dan sebuah project
+- Akun Supabase 
 
 ## Konfigurasi Supabase
 
